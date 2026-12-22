@@ -4,78 +4,78 @@
     "Status": "Current",
     "Entity": "Census Output Area (OA)",
     "Source": "ONS",
-    "Code Field": "OA21CD",
+    "Code Field": "CODE",
     "Country": "England",
     "Example Value": "E00000013",
     "N_Features": 188880,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Output_Areas_2021_EW_BFE_V9/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Output_Areas_2021_EW_BGC_V2/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Output_Areas_2021_EW_BGC_V2/FeatureServer/0"
+    "URL_BFE": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_OA_Boundary/FeatureServer/2",
+    "URL_BGC": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_OA_Boundary/FeatureServer/1",
+    "URL": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_OA_Boundary/FeatureServer/1"
   },
   {
     "Prefix": "W00",
     "Status": "Current",
     "Entity": "Census Output Area (OA)",
     "Source": "ONS",
-    "Code Field": "OA21CD",
+    "Code Field": "CODE",
     "Country": "Wales",
     "Example Value": "E00000013",
     "N_Features": 188880,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Output_Areas_2021_EW_BFE_V9/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Output_Areas_2021_EW_BGC_V2/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Output_Areas_2021_EW_BGC_V2/FeatureServer/0"
+    "URL_BFE": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_OA_Boundary/FeatureServer/2",
+    "URL_BGC": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_OA_Boundary/FeatureServer/1",
+    "URL": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_OA_Boundary/FeatureServer/1"
   },
   {
     "Prefix": "E01",
     "Status": "Current",
     "Entity": "Lower layer Super Output Area (LSOA)",
     "Source": "ONS",
-    "Code Field": "LSOA21CD",
+    "Code Field": "CODE",
     "Country": "England",
     "Example Value": "E01000006",
     "N_Features": 35672,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BFE_V10/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V5/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V5/FeatureServer/0"
+    "URL_BFE": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_LSOA_Boundary/FeatureServer/3",
+    "URL_BGC": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_LSOA_Boundary/FeatureServer/2",
+    "URL": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_LSOA_Boundary/FeatureServer/2"
   },
   {
     "Prefix": "W01",
     "Status": "Current",
     "Entity": "Lower layer Super Output Area (LSOA)",
     "Source": "ONS",
-    "Code Field": "LSOA21CD",
+    "Code Field": "CODE",
     "Country": "Wales",
     "Example Value": "E01000006",
     "N_Features": 35672,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BFE_V10/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V5/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V5/FeatureServer/0"
+    "URL_BFE": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_LSOA_Boundary/FeatureServer/3",
+    "URL_BGC": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_LSOA_Boundary/FeatureServer/2",
+    "URL": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_LSOA_Boundary/FeatureServer/2"
   },
   {
     "Prefix": "E02",
     "Status": "Current",
     "Entity": "Middle layer Super Output Area (MSOA); Intermediate Zone (S)",
     "Source": "ONS",
-    "Code Field": "MSOA21CD",
+    "Code Field": "CODE",
     "Country": "England",
     "Example Value": "E02000008",
     "N_Features": 7264,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Middle_layer_Super_Output_Areas_December_2021_Boundaries_EW_BFE_V8/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Middle_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V3/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Middle_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V3/FeatureServer/0"
+    "URL_BFE": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_MSOA_Boundary/FeatureServer/3",
+    "URL_BGC": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_MSOA_Boundary/FeatureServer/2",
+    "URL": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_MSOA_Boundary/FeatureServer/2"
   },
   {
     "Prefix": "W02",
     "Status": "Current",
     "Entity": "Middle layer Super Output Area (MSOA); Intermediate Zone (S)",
     "Source": "ONS",
-    "Code Field": "MSOA21CD",
+    "Code Field": "CODE",
     "Country": "Wales",
     "Example Value": "E02000008",
     "N_Features": 7264,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Middle_layer_Super_Output_Areas_December_2021_Boundaries_EW_BFE_V8/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Middle_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V3/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Middle_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V3/FeatureServer/0"
+    "URL_BFE": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_MSOA_Boundary/FeatureServer/3",
+    "URL_BGC": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_MSOA_Boundary/FeatureServer/2",
+    "URL": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_MSOA_Boundary/FeatureServer/2"
   },
   {
     "Prefix": "E04",
@@ -86,7 +86,7 @@
     "Country": "England",
     "Example Value": "E04001611",
     "N_Features": 11548,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_MAY_2026_EW_BFE/FeatureServer/0",
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_DEC_2026_EW_BFE/FeatureServer/0",
     "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_MAY_2026_EW_BGC/FeatureServer/0",
     "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_MAY_2026_EW_BGC/FeatureServer/0"
   },
@@ -99,7 +99,7 @@
     "Country": "Wales",
     "Example Value": "E04001611",
     "N_Features": 11548,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_MAY_2026_EW_BFE/FeatureServer/0",
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_DEC_2026_EW_BFE/FeatureServer/0",
     "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_MAY_2026_EW_BGC/FeatureServer/0",
     "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_MAY_2026_EW_BGC/FeatureServer/0"
   },
@@ -112,9 +112,9 @@
     "Country": "England",
     "Example Value": "S13002843",
     "N_Features": 8396,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BFE/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BGC/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BGC/FeatureServer/0"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BFE/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BGC/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BGC/FeatureServer/0"
   },
   {
     "Prefix": "W05",
@@ -125,9 +125,9 @@
     "Country": "Wales",
     "Example Value": "S13002843",
     "N_Features": 8396,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BFE/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BGC/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BGC/FeatureServer/0"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BFE/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BGC/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BGC/FeatureServer/0"
   },
   {
     "Prefix": "S13",
@@ -138,9 +138,9 @@
     "Country": "Scotland",
     "Example Value": "S13002843",
     "N_Features": 8396,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BFE/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BGC/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BGC/FeatureServer/0"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BFE/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BGC/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BGC/FeatureServer/0"
   },
   {
     "Prefix": "N08",
@@ -151,9 +151,9 @@
     "Country": "Northern Ireland",
     "Example Value": "S13002843",
     "N_Features": 8396,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BFE/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BGC/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_MAY_2026_UK_BGC/FeatureServer/0"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BFE/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BGC/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/WD_DEC_2026_UK_BGC/FeatureServer/0"
   },
   {
     "Prefix": "E06",
@@ -216,7 +216,7 @@
     "Country": "England",
     "Example Value": "E07000138",
     "N_Features": 361,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_May_2026_Boundaries_UK_BFE/FeatureServer/0",
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD_DEC_2026_UK_BFE/FeatureServer/0",
     "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_May_2026_Boundaries_UK_BGC/FeatureServer/0",
     "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_May_2026_Boundaries_UK_BGC/FeatureServer/0"
   },
@@ -264,7 +264,7 @@
     "Status": "Current",
     "Entity": "Metropolitan County",
     "Source": "ONS",
-    "Code Field": "mcty18cd",
+    "Code Field": "MCTY18CD",
     "Country": "England",
     "Example Value": "E11000006",
     "N_Features": 6,
@@ -450,9 +450,9 @@
     "Country": "England",
     "Example Value": "E26000006",
     "N_Features": 15,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BFE_V3/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BGC_V3/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BGC_V3/FeatureServer/0"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/National_Parks_December_2022_Boundaries_GB_BFE_V4/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/National_Parks_December_2022_Boundaries_GB_BGC_V4/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/National_Parks_December_2022_Boundaries_GB_BGC_V4/FeatureServer/0"
   },
   {
     "Prefix": "W18",
@@ -463,9 +463,9 @@
     "Country": "Wales",
     "Example Value": "E26000006",
     "N_Features": 15,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BFE_V3/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BGC_V3/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BGC_V3/FeatureServer/0"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/National_Parks_December_2022_Boundaries_GB_BFE_V4/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/National_Parks_December_2022_Boundaries_GB_BGC_V4/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/National_Parks_December_2022_Boundaries_GB_BGC_V4/FeatureServer/0"
   },
   {
     "Prefix": "S21",
@@ -476,9 +476,9 @@
     "Country": "Scotland",
     "Example Value": "E26000006",
     "N_Features": 15,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BFE_V3/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BGC_V3/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/NPARK_DEC_2022_GB_BGC_V3/FeatureServer/0"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/National_Parks_December_2022_Boundaries_GB_BFE_V4/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/National_Parks_December_2022_Boundaries_GB_BGC_V4/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/National_Parks_December_2022_Boundaries_GB_BGC_V4/FeatureServer/0"
   },
   {
     "Prefix": "E28",
@@ -489,7 +489,7 @@
     "Country": "England",
     "Example Value": "E28000005",
     "N_Features": 174,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Registration_Districts_December_2021_Boundaries_EW_BFE_v2/FeatureServer/0",
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/ArcGIS/rest/services/Registration_Districts_December_2021_Boundaries_EW_BFE_v2/FeatureServer/0",
     "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Registration_Districts_December_2021_Boundaries_EW_BGC_v2/FeatureServer/0",
     "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Registration_Districts_December_2021_Boundaries_EW_BGC_v2/FeatureServer/0"
   },
@@ -502,7 +502,7 @@
     "Country": "Wales",
     "Example Value": "E28000005",
     "N_Features": 174,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Registration_Districts_December_2021_Boundaries_EW_BFE_v2/FeatureServer/0",
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/ArcGIS/rest/services/Registration_Districts_December_2021_Boundaries_EW_BFE_v2/FeatureServer/0",
     "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Registration_Districts_December_2021_Boundaries_EW_BGC_v2/FeatureServer/0",
     "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Registration_Districts_December_2021_Boundaries_EW_BGC_v2/FeatureServer/0"
   },
@@ -511,65 +511,65 @@
     "Status": "Current",
     "Entity": "Travel to Work Areas",
     "Source": "ONS",
-    "Code Field": "TTWA11CD",
+    "Code Field": "CODE",
     "Country": "England",
     "Example Value": "E30000046",
     "N_Features": 228,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_FEB_in_United_Kingdom_2022/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_GCB_in_United_Kingdom_2022/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_GCB_in_United_Kingdom_2022/FeatureServer/0"
+    "URL_BFE": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/3",
+    "URL_BGC": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/2",
+    "URL": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/2"
   },
   {
     "Prefix": "W22",
     "Status": "Current",
     "Entity": "Travel to Work Areas",
     "Source": "ONS",
-    "Code Field": "TTWA11CD",
+    "Code Field": "CODE",
     "Country": "Wales",
     "Example Value": "E30000046",
     "N_Features": 228,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_FEB_in_United_Kingdom_2022/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_GCB_in_United_Kingdom_2022/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_GCB_in_United_Kingdom_2022/FeatureServer/0"
+    "URL_BFE": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/3",
+    "URL_BGC": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/2",
+    "URL": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/2"
   },
   {
     "Prefix": "S22",
     "Status": "Current",
     "Entity": "Travel to Work Areas",
     "Source": "ONS",
-    "Code Field": "TTWA11CD",
+    "Code Field": "CODE",
     "Country": "Scotland",
     "Example Value": "E30000046",
     "N_Features": 228,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_FEB_in_United_Kingdom_2022/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_GCB_in_United_Kingdom_2022/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_GCB_in_United_Kingdom_2022/FeatureServer/0"
+    "URL_BFE": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/3",
+    "URL_BGC": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/2",
+    "URL": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/2"
   },
   {
     "Prefix": "N12",
     "Status": "Current",
     "Entity": "Travel to Work Areas",
     "Source": "ONS",
-    "Code Field": "TTWA11CD",
+    "Code Field": "CODE",
     "Country": "Northern Ireland",
     "Example Value": "E30000046",
     "N_Features": 228,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_FEB_in_United_Kingdom_2022/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_GCB_in_United_Kingdom_2022/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_GCB_in_United_Kingdom_2022/FeatureServer/0"
+    "URL_BFE": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/3",
+    "URL_BGC": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/2",
+    "URL": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/2"
   },
   {
     "Prefix": "K01",
     "Status": "Current",
     "Entity": "Travel to Work Areas",
     "Source": "ONS",
-    "Code Field": "TTWA11CD",
+    "Code Field": "CODE",
     "Country": "Other",
     "Example Value": "E30000046",
     "N_Features": 228,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_FEB_in_United_Kingdom_2022/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_GCB_in_United_Kingdom_2022/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Travel_to_Work_Areas_Dec_2011_GCB_in_United_Kingdom_2022/FeatureServer/0"
+    "URL_BFE": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/3",
+    "URL_BGC": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/2",
+    "URL": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2011_TTWA_Boundary/FeatureServer/2"
   },
   {
     "Prefix": "E31",
@@ -773,7 +773,7 @@
     "Country": "England",
     "Example Value": "E43000182",
     "N_Features": 11548,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_MAY_2026_EW_BFE/FeatureServer/0",
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_DEC_2026_EW_BFE/FeatureServer/0",
     "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_MAY_2026_EW_BGC/FeatureServer/0",
     "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/PARNCP_MAY_2026_EW_BGC/FeatureServer/0"
   },
@@ -782,7 +782,7 @@
     "Status": "Current",
     "Entity": "Public Health England Centres",
     "Source": "ONS",
-    "Code Field": "phec16cd",
+    "Code Field": "PHEC16CD",
     "Country": "England",
     "Example Value": "E45000010",
     "N_Features": 9,
@@ -808,13 +808,13 @@
     "Status": "Current",
     "Entity": "Combined Authorities",
     "Source": "ONS",
-    "Code Field": "CAUTH25CD",
+    "Code Field": "CAUTH24CD",
     "Country": "England",
     "Example Value": "E47000013",
     "N_Features": 11,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/CAUTH_MAY_2025_EN_BFE/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/CAUTH_MAY_2025_EN_BGC/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/CAUTH_MAY_2025_EN_BGC/FeatureServer/0"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Combined_Authorities_December_2023_Boundaries_EN_BFE/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Combined_Authorities_December_2023_Boundaries_EN_BGC/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Combined_Authorities_December_2023_Boundaries_EN_BGC/FeatureServer/0"
   },
   {
     "Prefix": "E48",
@@ -824,7 +824,7 @@
     "Code Field": "LRF20CD",
     "Country": "England",
     "Example Value": "E46000004",
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Resilience_Forums_December_2020_Boundaries_EW_BFE_V2/FeatureServer/0",
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Resilience_Forums_December_2020_Boundaries_EW_BFE_V2/FeatureServer",
     "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Resilience_Forums_December_2020_Boundaries_EW_BGC_V2/FeatureServer/0",
     "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Resilience_Forums_December_2020_Boundaries_EW_BGC_V2/FeatureServer/0"
   },
@@ -835,7 +835,7 @@
     "Source": "unknown",
     "Code Field": "LEPOP21CD",
     "Country": "England",
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Enterprise_Partnership_Overlapping_Parts_May_2021_EN_BFC_2022/FeatureServer/0",
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Enterprise_Partnership_Overlapping_Parts_May_2021_EN_BFE_2022/FeatureServer/0",
     "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Enterprise_Partnership_Overlapping_Parts_May_2021_EN_BGC_2022/FeatureServer/0",
     "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Enterprise_Partnership_Overlapping_Parts_May_2021_EN_BGC_2022/FeatureServer/0"
   },
@@ -847,8 +847,8 @@
     "Code Field": "LEPNOP21CD",
     "Country": "England",
     "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Enterprise_Partnership_Non_Overlapping_Parts_May_2021_EN_BFE_2022/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Enterprise_Partnership_Non_Overlapping_Parts_May_2021_EN_BGC__2022/FeatureServer/0",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Enterprise_Partnership_Non_Overlapping_Parts_May_2021_EN_BGC__2022/FeatureServer/0"
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Enterprise_Partnership_Non_Overlapping_Parts_May_2021_EN_BGC_2022/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Enterprise_Partnership_Non_Overlapping_Parts_May_2021_EN_BGC_2022/FeatureServer/0"
   },
   {
     "Prefix": "E54",
@@ -907,52 +907,52 @@
     "Status": "Current",
     "Entity": "Local Planning Authorities",
     "Source": "ONS",
-    "Code Field": "LPA23CD",
+    "Code Field": "LPA26CD",
     "Country": "England",
     "Example Value": "E60000006",
     "N_Features": 379,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BFE_V2/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BGC_V2/FeatureServer/1",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BGC_V2/FeatureServer/1"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BFE_V2/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BGC_V2/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BGC_V2/FeatureServer/0"
   },
   {
     "Prefix": "W43",
     "Status": "Current",
     "Entity": "Local Planning Authorities",
     "Source": "ONS",
-    "Code Field": "LPA23CD",
+    "Code Field": "LPA26CD",
     "Country": "Wales",
     "Example Value": "E60000006",
     "N_Features": 379,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BFE_V2/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BGC_V2/FeatureServer/1",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BGC_V2/FeatureServer/1"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BFE_V2/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BGC_V2/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BGC_V2/FeatureServer/0"
   },
   {
     "Prefix": "S44",
     "Status": "Current",
     "Entity": "Local Planning Authorities",
     "Source": "ONS",
-    "Code Field": "LPA23CD",
+    "Code Field": "LPA26CD",
     "Country": "Scotland",
     "Example Value": "E60000006",
     "N_Features": 379,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BFE_V2/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BGC_V2/FeatureServer/1",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BGC_V2/FeatureServer/1"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BFE_V2/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BGC_V2/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BGC_V2/FeatureServer/0"
   },
   {
     "Prefix": "N13",
     "Status": "Current",
     "Entity": "Local Planning Authorities",
     "Source": "ONS",
-    "Code Field": "LPA23CD",
+    "Code Field": "LPA26CD",
     "Country": "Northern Ireland",
     "Example Value": "E60000006",
     "N_Features": 379,
-    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BFE_V2/FeatureServer/0",
-    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BGC_V2/FeatureServer/1",
-    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_APR_2023_UK_BGC_V2/FeatureServer/1"
+    "URL_BFE": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BFE_V2/FeatureServer/0",
+    "URL_BGC": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BGC_V2/FeatureServer/0",
+    "URL": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LPA_JAN_2026_UK_BGC_V2/FeatureServer/0"
   },
   {
     "Prefix": "E63",
